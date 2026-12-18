@@ -1,2 +1,2 @@
-# java-basics
-Learning Java from the basics
+# Learning Java ☕
+Personal repository to learn and practice the language from zero
